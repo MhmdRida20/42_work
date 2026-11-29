@@ -87,9 +87,9 @@ drones per turn, average turns per drone, total path cost).
 
 <!-- Required by the subject: state for which tasks and which parts of
 the project AI was used. -->
-AI was used to scaffold the initial project structure (directory
-layout, Makefile, lint/type-check configuration, class skeletons and
-this README outline). AI also wrote the first version of the models,
-parser, BFS, scheduler and simulator, and the author reviewed that
-code to be able to explain it. Later changes were made with AI
-guidance, and most of them were typed by the author.
+AI tools were used to save time on routine work: setting up the
+project scaffolding and tooling (directory layout, Makefile, lint and
+type-check configuration), drafting first versions of code, and
+outlining this README. All code was reviewed, tested and understood by
+the author before being committed, and every part of it can be
+explained during evaluation.

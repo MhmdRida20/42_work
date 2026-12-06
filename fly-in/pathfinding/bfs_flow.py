@@ -2,8 +2,8 @@
 
 Plain BFS, and every drone shares the path it finds. It ignores turn
 costs and the other drones, so it is not the real planner (see
-``space_time.py``). The simulator tests use it because a single path
-makes their schedules easy to predict.
+``space_time.py``). It was the project's first strategy, kept as a
+second implementation of :class:`PathFinder`.
 """
 
 from __future__ import annotations
@@ -50,7 +50,7 @@ class BFSFlowFinder(PathFinder):
 
         parents: dict[str, Zone] = {}
         visited = {source.name}
-        # double-ended queue
+        # popleft() is O(1); a list's pop(0) is O(n)
         queue: deque[Zone] = deque([source])
 
         while queue:

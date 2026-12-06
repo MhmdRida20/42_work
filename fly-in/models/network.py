@@ -1,8 +1,8 @@
 """Network: the graph of zones and their connections.
 
 No third-party graph library is used (networkx / graphlib are
-forbidden). BFS / Dijkstra / flow are implemented by hand in the
-``pathfinding`` package.
+forbidden). BFS, Dijkstra and the space-time search are written by
+hand in the ``pathfinding`` package.
 """
 
 from __future__ import annotations
@@ -119,6 +119,8 @@ class Network:
 
         Raises:
             ValueError: If ``a`` and ``b`` are not directly connected.
+                Map problems are caught by the parser, so this only
+                happens if a planned route is wrong (a bug).
         """
         for connection in self.neighbors(a):
             if connection.other_end(a) is b:

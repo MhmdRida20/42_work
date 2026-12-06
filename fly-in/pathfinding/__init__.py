@@ -1,1 +1,1 @@
-"""Pathfinding: hand-written path and flow search (no libraries)."""
+"""Pathfinding: hand-written path search (no graph library)."""
